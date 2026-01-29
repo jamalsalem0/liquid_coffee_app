@@ -1,0 +1,67 @@
+name: liquidcoffee
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.8
+  dartz: ^0.10.1
+  equatable: ^2.0.8
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_bloc: ^9.1.1
+  flutter_svg: ^2.2.3
+  gap: ^3.0.1
+  get_it: ^9.2.0
+  go_router: ^17.0.1
+  google_fonts: ^7.0.2
+  http: ^1.6.0
+  readmore: ^3.0.0
+  shared_preferences: ^2.5.4
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^6.0.0
+  # المكتبة المسؤولة عن شاشة البداية الاحترافية (Native)
+  flutter_native_splash: ^2.3.1
+  flutter_test:
+    sdk: flutter
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png" # تأكد إن المسار ده صح والصورة موجودة
+  min_sdk_android: 21 # عشان يدعم أندرويد حديث
+# إعدادات شاشة البداية
+flutter_native_splash:
+  color: "#141921" # نفس لون خلفية تطبيقنا (Dark Theme)
+  image: "assets/images/splash_logo.png" # اللوجو اللي هيظهر في النص
+  android_12: # دعم خاص لأندرويد 12+ (بيكون ليه شكل مميز)
+    image: "assets/images/splash_logo.png"
+    color: "#141921"
+  fullscreen: true # ملء الشاشة
